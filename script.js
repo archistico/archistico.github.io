@@ -66,6 +66,8 @@ const PROJECTS = [
     desc: 'Trasforma qualsiasi file in un\'immagine PNG e lo ricostruisce identico.' },
   { repo: 'CountLinesOfCode', name: 'clsoc', area: 'desk', stack: 'C# · .NET 8',
     desc: 'Conta le righe di codice di una cartella da riga di comando.' },
+  { repo: 'C-Sharp-e-.NET-in-pratica', name: 'C# e .NET in pratica', area: 'desk', stack: 'C# · .NET · ASP.NET Core · EF Core',
+    desc: 'Testo e codice del libro: dal linguaggio alle architetture modulari, con test, web, async, sicurezza e DevOps.' },
   { repo: 'WPF-in-pratica', name: 'WPF in pratica', area: 'desk', stack: 'C# · WPF · MVVM',
     desc: 'Codice del libro: dalle fondamenta di XAML e binding a un\'applicazione desktop completa.' },
 
