@@ -1,270 +1,421 @@
 <!DOCTYPE html>
-<!--[if lt IE 7 ]><html class="ie ie6" lang="en"> <![endif]-->
-<!--[if IE 7 ]><html class="ie ie7" lang="en"> <![endif]-->
-<!--[if IE 8 ]><html class="ie ie8" lang="en"> <![endif]-->
-<!--[if (gte IE 9)|!(IE)]><!--><html lang="en"> <!--<![endif]-->
+<html lang="it" class="no-js">
 <head>
-<meta charset="utf-8">
-<title>CV - Emilie Rollandin</title>
-<meta name="description" content="" />
-<meta name="author" content="Emilie Rollandin" />
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
-<!-- CSS -->
-<link href='http://fonts.googleapis.com/css?family=Open+Sans:300' rel='stylesheet' type='text/css' />
-<link href='http://fonts.googleapis.com/css?family=Muli:300' rel='stylesheet' type='text/css'>
-<link rel="stylesheet" href="css/skeleton.css" />
-<link rel="stylesheet" href="css/layout.css" />
-<link rel="stylesheet" href="css/base.css" />
-<!--[if lt IE 9]>
-<script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
-<![endif]-->
-<link rel="shortcut icon" href="images/favicon.ico">
+  <meta charset="UTF-8">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emilie Rollandin · Architetto e sviluppatrice software</title>
+  <meta name="description" content="Emilie Rollandin, architetto e sviluppatrice software a Saint-Vincent (AO). Oggi al Casino de la Vallée; fondatrice di Studio Archistico, art director di Elmi's World e autrice di progetti open source in C#/.NET, PHP e JavaScript.">
+  <meta name="author" content="Emilie Rollandin">
+  <meta name="theme-color" content="#f4f1ea">
+  <link rel="canonical" href="https://archistico.github.io/">
 
-<!--[if (IE)]><!--><script src="js/respond.min.js"></script><!--<![endif]-->
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Emilie Rollandin · Architetto e sviluppatrice software">
+  <meta property="og:description" content="Dal progetto architettonico al codice: percorso, progetti open source e contatti.">
+  <meta property="og:url" content="https://archistico.github.io/">
+  <meta property="og:image" content="https://archistico.github.io/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Emilie Rollandin",
+    "jobTitle": "Architetto e sviluppatrice software",
+    "worksFor": { "@type": "Organization", "name": "Casino de la Vallée" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Saint-Vincent", "addressRegion": "AO", "addressCountry": "IT" },
+    "email": "mailto:info@archistico.com",
+    "url": "https://archistico.github.io/",
+    "sameAs": [
+      "https://github.com/archistico",
+      "https://www.linkedin.com/in/emilie-rollandin-a8a5831a6/",
+      "https://www.archistico.com/"
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Salta al contenuto</a>
 
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Emilie Rollandin, torna all'inizio">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="3"/><path d="M9 11h10M9 20h8M9 29h10M9 11v18M23 29V11h5a4.5 4.5 0 0 1 0 9h-5m5 0 4.5 9"/></svg>
+        <span class="brand-text">Emilie Rollandin</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Apri il menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Navigazione principale">
+        <a href="#profilo">Profilo</a>
+        <a href="#percorso">Percorso</a>
+        <a href="#progetti">Progetti</a>
+        <a href="#studio">Studio &amp; editoria</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+    </div>
+  </header>
 
-<div class="container">
-	<div class="row">
-	<div class="two-thirds column myname">
-		<h1 class="remove-bottom">Emilie Rollandin</h1>
-		<div class="subheader"><span class="nowrap">Architetto</span></div>
-		
-		
-	</div>
-	<div class="one-third column infos">
-		<!--p>&nbsp;</p-->
-		<p>&nbsp;</p>
-		<p><a href="mailto:info@archistico.com">info@archistico.com</a></p>
-		<span class="nowrap">Sito: </span><a href="http://www.archistico.com"><span class="scheme">http://</span>archistico.com</a>
-	</div>
-	</div>
+  <main id="main">
 
-	<hr>
+    <!-- ============================================================ HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Saint-Vincent · Valle d'Aosta</p>
+          <h1 id="hero-title">Emilie Rollandin</h1>
+          <p class="hero-role">Architetto <span aria-hidden="true">/</span> sviluppatrice software</p>
+          <p class="hero-lead">Progetto edifici e scrivo software con lo stesso metodo: rilievo, misura, disegno, verifica. Oggi lavoro nello sviluppo software al <strong>Casino de la Vallée</strong> di Saint-Vincent; in parallelo pubblico strumenti open source, dal CAD 2D ai simulatori.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#progetti">Vedi i progetti</a>
+            <a class="btn btn-line" href="#contatti">Contattami</a>
+          </div>
+        </div>
+      </div>
 
+      <div class="wrap">
+        <dl class="cartiglio">
+          <div><dt>Oggi</dt><dd>Casino de la Vallée</dd></div>
+          <div><dt>Studio</dt><dd>Archistico, dal 2010</dd></div>
+          <div><dt>Editoria</dt><dd>Art director Elmi's World</dd></div>
+          <div><dt>Open source</dt><dd><a href="https://github.com/archistico" target="_blank" rel="noopener">@archistico</a></dd></div>
+        </dl>
+      </div>
+    </section>
 
-	<div class="row">
-	<div class="one-third column">
-		<h2>Esperienze <a id="experience" href="#experience">�</a></h2>
-	</div>
-	<div class="two-thirds column" section="experience">
+    <!-- ========================================================= PROFILO -->
+    <section class="section" id="profilo" aria-labelledby="profilo-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Tav. 01 — Profilo</p>
+          <h2 id="profilo-title">Due mestieri, <em>un solo metodo</em></h2>
+          <p class="intro">Mi sono laureata in architettura al Politecnico di Torino e mi sono specializzata a Marsiglia, tra creazione digitale e sistemi informativi, fino a un periodo di ricerca al CNRS. Da allora lavoro su tre fronti che si parlano: il cantiere, il codice e la pagina stampata.</p>
+        </header>
 
-		<h3><span class="date"><span>2015 <span class="duration">Oggi</span></span></span> Software Architect</h3>
-		<h4>PGC - Programma di Gestione Cooperativa</h4>
-		<p>
-		Testo
-		</p>
-		<p>
-		</p>
-		<ul>
-			<li>
-				<ul>
-					<li>Punto 1<br>
-					Descrizione.
-					<br>&nbsp;
-					</li>
-					<li>Punto 2<br>
-					Descrizione.
-					</li>
-					<li>Manutenzione e aggiornamento<br>
-					</li>
-				</ul>
-			</li>
+        <div class="tracks">
+          <article class="track">
+            <h3><span class="track-num">A</span> Architettura</h3>
+            <ul class="ticks">
+              <li>Nuove costruzioni, ristrutturazioni, trasformazioni di interni ed esterni</li>
+              <li>Rilievi, concorsi e immagini fotorealistiche dei progetti</li>
+              <li>Coordinatrice della sicurezza (CSP/CSE), prevenzione incendi, certificazione energetica in Valle d'Aosta</li>
+            </ul>
+            <p class="tools">AutoCAD · Revit · SketchUp · Blender · Concrete Sismicad · Primus · Namirial Termo</p>
+          </article>
+          <article class="track">
+            <h3><span class="track-num">B</span> Software</h3>
+            <ul class="ticks">
+              <li>Applicazioni desktop in C#/.NET: WPF, Avalonia, Windows Forms, VB.NET</li>
+              <li>Gestionali web in PHP e Symfony, con Doctrine e SQLite</li>
+              <li>Software per cooperative, case editrici, studi tecnici e grafici</li>
+            </ul>
+            <p class="tools">C# · VB.NET · PHP · Symfony · JavaScript · Python · SQL Server · MySQL · SQLite · Git</p>
+          </article>
+          <article class="track">
+            <h3><span class="track-num">C</span> Grafica &amp; editoria</h3>
+            <ul class="ticks">
+              <li>Art direction della casa editrice Elmi's World dal 2010</li>
+              <li>Impaginazione, copertine e materiali di comunicazione</li>
+              <li>Disegno di caratteri tipografici, distribuiti gratuitamente</li>
+            </ul>
+            <p class="tools">Photoshop · Illustrator · InDesign</p>
+          </article>
+        </div>
 
-			<li>
-				Cooperativa website : <a href="http://www" target="_blank">www.lasvolta.it</a>
-				</li>
-				<li class="taglist">
-				<span class="tag">C#</span>-
-				<span class="tag">Javascript</span>-
-				<span class="tag">HTML5</span>-
-				<span class="tag">Windows</span>-
-				<span class="tag">XML</span>-
-				<span class="tag">MYSQL</span>-
-				<span class="tag">Visual Studio 2013</span>-
-				<div class="endtag"></div>
-			</li>
-		</ul>
+        <dl class="facts">
+          <div><dt>Lingue</dt><dd>Italiano · Francese (ottimo) · Inglese (base)</dd></div>
+          <div><dt>Fuori dal lavoro</dt><dd>Pittura, musica, moto, boschi e funghi. Per cinque anni volontaria barelliera della Croce Rossa Italiana.</dd></div>
+        </dl>
+      </div>
+    </section>
 
-		<hr>
+    <!-- ======================================================== PERCORSO -->
+    <section class="section section-alt" id="percorso" aria-labelledby="percorso-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Tav. 02 — Percorso</p>
+          <h2 id="percorso-title">Esperienze e formazione</h2>
+        </header>
 
-	</div>
-	</div>
+        <div class="path-grid">
+          <div>
+            <h3 class="col-title">Esperienze</h3>
+            <ol class="timeline">
+              <li class="is-current">
+                <span class="when">Oggi</span>
+                <div>
+                  <h4>Casino de la Vallée · Saint-Vincent</h4>
+                  <p>Sviluppo software: applicazioni desktop e strumenti interni in C#/.NET e VB.NET, database SQL Server e reportistica.</p>
+                </div>
+              </li>
+              <li>
+                <span class="when">2015</span>
+                <div>
+                  <h4>Software architect · PGC, Programma di Gestione Cooperativa</h4>
+                  <p>Progettazione e sviluppo del gestionale per la cooperativa La Svolta, con manutenzione del sito web. C#, JavaScript, MySQL.</p>
+                </div>
+              </li>
+              <li>
+                <span class="when">2010 — 2019</span>
+                <div>
+                  <h4>Studio Archistico · Saint-Vincent</h4>
+                  <p>Il mio studio: progettazione architettonica, render, siti web e software su misura per clienti e studi professionali.</p>
+                </div>
+              </li>
+              <li>
+                <span class="when">dal 2010</span>
+                <div>
+                  <h4>Art director · Casa editrice Elmi's World</h4>
+                  <p>Impostazione grafica dei libri e della comunicazione; sito web e gestionale editoriale Helpbook. Nel 2012–2013 co-organizzatrice della fiera del libro <em>Valle dei libri</em>.</p>
+                </div>
+              </li>
+              <li>
+                <span class="when">2006 — 2010</span>
+                <div>
+                  <h4>Studio Associato D.G.M.</h4>
+                  <p>Progettazione di interventi diversi.</p>
+                </div>
+              </li>
+              <li>
+                <span class="when">2005 — 2019</span>
+                <div>
+                  <h4>Collaborazioni con studi di architettura</h4>
+                  <p>Studio RG (2005–2019), studio dell'arch. Pierluigi Marquis per edilizia residenziale e alberghiera (2005–2006), studio dell'arch. Aldo Lombard per rilievi, progetti e concorsi (2006).</p>
+                </div>
+              </li>
+              <li>
+                <span class="when">2004 — 2005</span>
+                <div>
+                  <h4>Ricerca · CNRS, Marsiglia</h4>
+                  <p>Attività di ricerca durante il master in sistemi informativi.</p>
+                </div>
+              </li>
+              <li>
+                <span class="when">1993 — 1996</span>
+                <div>
+                  <h4>Studio RG</h4>
+                  <p>Edilizia residenziale, durante gli studi.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
 
-	<!-- <hr> -->
+          <div>
+            <h3 class="col-title">Formazione</h3>
+            <ol class="timeline timeline-compact">
+              <li>
+                <span class="when">2004 — 2005</span>
+                <div>
+                  <h4>Master <i lang="fr">Sciences de l'Information et des Systèmes</i></h4>
+                  <p>ENSAM Aix-en-Provence · Université Aix-Marseille</p>
+                </div>
+              </li>
+              <li>
+                <span class="when">2002 — 2003</span>
+                <div>
+                  <h4>D.P.E.A. <i lang="fr">Métiers de la création et applications numériques</i></h4>
+                  <p>École d'Architecture de Marseille-Luminy</p>
+                </div>
+              </li>
+              <li>
+                <span class="when">1996 — 2004</span>
+                <div>
+                  <h4>Laurea in Architettura</h4>
+                  <p>Politecnico di Torino</p>
+                </div>
+              </li>
+              <li>
+                <span class="when">—</span>
+                <div>
+                  <h4>Diploma di geometra</h4>
+                  <p>ITCG Panorama, Châtillon</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- ======================================================== PROGETTI -->
+    <section class="section" id="progetti" aria-labelledby="progetti-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Tav. 03 — Progetti</p>
+          <h2 id="progetti-title">Software <em>open source</em></h2>
+          <p class="intro">Tutto open source su <a href="https://github.com/archistico" target="_blank" rel="noopener">GitHub</a>: applicazioni desktop in C#/.NET, gestionali Symfony, piccole web app e simulatori didattici.</p>
+        </header>
 
-	<div class="row" style="page-break-before: always">
-	<div class="one-third column">
-		<h2>Tempo libero <a id="sparetime" href="#sparetime">�</a></h2>
-	</div>
-	<div class="two-thirds column" section="sparetime">
+        <h3 class="sub-title">In evidenza</h3>
+        <div class="featured">
+          <article class="feature">
+            <img src="img/opencad2d.jpg" alt="Interfaccia di OpenCad2D con un disegno assonometrico, barra degli strumenti e pannello proprietà" width="800" height="500" loading="lazy">
+            <div class="feature-body">
+              <p class="meta">C# · .NET 8 · Avalonia</p>
+              <h4><a class="stretched" href="https://github.com/archistico/OpenCad2D" target="_blank" rel="noopener">OpenCad2D</a></h4>
+              <p>CAD 2D sperimentale costruito da zero: geometria, documento, strumenti di disegno, snap, quote ed export DXF, SVG e PDF in livelli separati e testabili.</p>
+            </div>
+          </article>
+          <article class="feature">
+            <img src="img/generativeart.jpg" alt="GenerativeArt Studio mentre genera un mosaico Voronoi" width="800" height="500" loading="lazy">
+            <div class="feature-body">
+              <p class="meta">C# · .NET 10 · Avalonia · SkiaSharp</p>
+              <h4><a class="stretched" href="https://github.com/archistico/GArchistico" target="_blank" rel="noopener">GenerativeArt Studio</a></h4>
+              <p>Arte generativa con 30 generatori: flussi, pennellate, mosaici, incisioni. Ricette JSON riproducibili ed export in 4K.</p>
+            </div>
+          </article>
+          <article class="feature">
+            <img src="img/simrisorse.jpg" alt="Schermata della colonia in SimRisorse con elenco degli edifici e lavoratori" width="800" height="500" loading="lazy">
+            <div class="feature-body">
+              <p class="meta">C# · .NET 10 · Avalonia · SQLite</p>
+              <h4><a class="stretched" href="https://github.com/archistico/SimRisorse" target="_blank" rel="noopener">SimRisorse</a></h4>
+              <p>Gestionale di risorse, popolazione e filiere produttive con interfaccia pixel art: costruisci, assegna i lavoratori, sviluppa la ricerca.</p>
+            </div>
+          </article>
+          <article class="feature">
+            <img src="img/industrialcontrols.jpg" alt="Indicatori circolari e lineari in stile pannello industriale" width="800" height="500" loading="lazy">
+            <div class="feature-body">
+              <p class="meta">C# · .NET 10 · Avalonia</p>
+              <h4><a class="stretched" href="https://github.com/archistico/IndustrialControls" target="_blank" rel="noopener">IndustrialControls.Avalonia</a></h4>
+              <p>Libreria di controlli ispirati ai pannelli di comando industriali degli anni Novanta: strumenti, allarmi, interruttori, trend.</p>
+            </div>
+          </article>
+        </div>
 
-		<h3><span class="date"><span>2014</span></span> Progetti personali</h3>
-		<h4>Progetto 1</h4>
-		<p>
-		TESTO. Running in the MS Windows environment, its use is governed by GPL License.
-		</p>
-		<ul>
-			<li>
-			<ul>
-				<li>Software design / architecture / implementation / documentation / testing</li>
-			</ul>
-			</li>
+        <h3 class="sub-title">Da provare subito nel browser</h3>
+        <div class="demos">
+          <article class="demo">
+            <img src="img/calendario.jpg" alt="Calendario Studio, vista annuale" width="800" height="500" loading="lazy">
+            <h4><a class="stretched" href="https://archistico.github.io/Calendario/" target="_blank" rel="noopener">Calendario Studio</a></h4>
+            <p>Calendari A4 personalizzati e pronti da stampare.</p>
+          </article>
+          <article class="demo">
+            <img src="img/cocktail.jpg" alt="Pagina iniziale di Cocktail Mood" width="800" height="500" loading="lazy">
+            <h4><a class="stretched" href="https://archistico.github.io/Cocktail/" target="_blank" rel="noopener">Cocktail Mood</a></h4>
+            <p>Ricette per ingredienti, gusto e provenienza.</p>
+          </article>
+          <article class="demo">
+            <img src="img/pizza.jpg" alt="Pagina iniziale di Pizza Mood" width="800" height="500" loading="lazy">
+            <h4><a class="stretched" href="https://archistico.github.io/pizza/" target="_blank" rel="noopener">Pizza Mood</a></h4>
+            <p>Scegli gli ingredienti, trova la pizza.</p>
+          </article>
+          <article class="demo">
+            <img src="img/distanzespaziali.jpg" alt="Distanze Spaziali con la tabella dei corpi celesti" width="800" height="500" loading="lazy">
+            <h4><a class="stretched" href="https://archistico.github.io/DistanzeSpaziali/" target="_blank" rel="noopener">Distanze Spaziali</a></h4>
+            <p>Il sistema solare in scala con una Terra piccola come un capello.</p>
+          </article>
+          <article class="demo">
+            <img src="img/bookcoverpdf.jpg" alt="Modulo di BookCover PDF per i dati della copertina" width="800" height="500" loading="lazy">
+            <h4><a class="stretched" href="https://archistico.github.io/BookCoverPdf/" target="_blank" rel="noopener">BookCover PDF</a></h4>
+            <p>Base tecnica di una copertina: dorso, alette, abbondanze, EAN-13.</p>
+          </article>
+        </div>
 
-			<li>Nome progetto sito : <a href="https://sito" target="_blank">indirizzo sito</a> 
-			<br>
-			git (sources) : <a href="https://github.com/" target="_blank">github.com/</a>
-			</li>
-			<li class="taglist">
-			<span class="tag">C#</span>-
-			<span class="tag">WPF</span>-
-			<span class="tag">Windows</span>-
-			<span class="tag">MySQL</span>-
-			<span class="tag">XML</span>-
-			<span class="tag">Visual Studio 2013</span>
+        <h3 class="sub-title" id="archivio-title">Archivio completo</h3>
+        <div class="controls">
+          <label class="search">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4.5 4.5"/></svg>
+            <span class="visually-hidden">Cerca nei progetti</span>
+            <input id="project-search" type="search" placeholder="Cerca per nome, tecnologia, descrizione…" autocomplete="off">
+          </label>
+          <div class="filters" id="filters" role="group" aria-label="Filtra per area"></div>
+        </div>
+        <p class="count" id="count" role="status" aria-live="polite"></p>
+        <ul class="archive" id="archive" aria-labelledby="archivio-title"></ul>
+        <noscript><p class="noscript">L'archivio filtrabile richiede JavaScript. Trovi tutti i progetti su <a href="https://github.com/archistico?tab=repositories">github.com/archistico</a>.</p></noscript>
+      </div>
+    </section>
 
-			<div class="endtag"></div>
-			</li>
-		</ul>
+    <!-- ================================================ STUDIO & EDITORIA -->
+    <section class="section section-alt" id="studio" aria-labelledby="studio-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Tav. 04 — Studio &amp; editoria</p>
+          <h2 id="studio-title">Oltre il codice</h2>
+        </header>
 
-	</div>
-	</div>
+        <div class="studio-grid">
+          <article class="panel">
+            <p class="meta">Architettura · grafica · web</p>
+            <h3>Studio Archistico</h3>
+            <p>Lo studio con cui ho firmato progetti, rilievi e concorsi, oltre a siti e software su misura.</p>
+            <ul class="links">
+              <li><a href="https://www.archistico.com/rilievo-chiesa-moron/" target="_blank" rel="noopener">Rilievo Chiesa di Moron</a></li>
+              <li><a href="https://www.archistico.com/concorso-bich/" target="_blank" rel="noopener">Concorso Bich</a></li>
+              <li><a href="https://www.archistico.com/ristrutturazione-moron/" target="_blank" rel="noopener">Ristrutturazione a Moron</a></li>
+              <li><a href="https://www.archistico.com/" target="_blank" rel="noopener">archistico.com ↗</a></li>
+            </ul>
+          </article>
+          <article class="panel">
+            <p class="meta">Casa editrice · Padova</p>
+            <h3>Elmi's World</h3>
+            <p>Dal 2010 curo la grafica dei libri e della comunicazione. Ho realizzato il sito e <strong>Helpbook</strong> (2017), il gestionale editoriale in PHP e JavaScript: opere, tirature, spedizioni, rese, magazzino e diritti d'autore.</p>
+            <ul class="links">
+              <li><a href="https://www.archistico.com/helpbook/" target="_blank" rel="noopener">Scheda Helpbook</a></li>
+              <li><a href="https://www.elmisworld.com/" target="_blank" rel="noopener">elmisworld.com ↗</a></li>
+            </ul>
+          </article>
+          <article class="panel">
+            <p class="meta">Tipografia · download gratuiti</p>
+            <h3>Font</h3>
+            <p>Tre caratteri disegnati da me, liberi da scaricare dallo shop dello studio.</p>
+            <ul class="links">
+              <li><a href="https://www.archistico.com/product/font-ritaglio/" target="_blank" rel="noopener">Ritaglio</a></li>
+              <li><a href="https://www.archistico.com/product/font-archistico/" target="_blank" rel="noopener">Archistico</a></li>
+              <li><a href="https://www.archistico.com/product/font-rollandinemilie/" target="_blank" rel="noopener">RollandinEmilie</a></li>
+            </ul>
+          </article>
+          <article class="panel panel-book">
+            <img src="img/wpf-in-pratica.jpg" alt="Copertina del libro WPF in pratica di Emilie Rollandin" width="420" height="630" loading="lazy">
+            <div>
+              <p class="meta">Libro · materiale su GitHub</p>
+              <h3>WPF in pratica</h3>
+              <p>Dalle fondamenta a un'applicazione desktop completa: XAML, binding, MVVM e un caso d'uso finale, con tutto il codice degli esempi.</p>
+              <ul class="links">
+                <li><a href="https://github.com/archistico/WPF-in-pratica" target="_blank" rel="noopener">Repository del libro ↗</a></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-	<hr>
+    <!-- ======================================================== CONTATTI -->
+    <section class="section" id="contatti" aria-labelledby="contatti-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Tav. 05 — Contatti</p>
+          <h2 id="contatti-title">Parliamone</h2>
+          <p class="intro">Per una collaborazione, una domanda su un progetto open source o due chiacchiere su architettura e software.</p>
+        </header>
 
-	<div class="row" style="page-break-before: always">
-	<div class="one-third column">
-		<h2>Competenze <a id="skills" href="#skills">�</a></h2>
-	</div>
-	<div class="two-thirds column" section="skills">
-		<h3>Architettura</h3>
-		<p class="taglist2">
-		<span class="tag">Edifici a basso consumo energetico</span><br>
-		<span class="tag">Controllo di ogni aspetto dal cantiere all'edificio finito</span><br>
-		</p>
-		<div class="endtag"></div>
-		
-		<h3>Languaggi di programmazione</h3>
-		<p class="taglist2">
-		<span class="tag star-3">C#, VB.NET, WPF</span><br>
-		<span class="tag star-2">Java</span><br>
-		<span class="tag star-1">Python</span>
-		</p>
-		<div class="endtag"></div>
+        <ul class="contacts">
+          <li><a href="mailto:info@archistico.com"><span>Email</span><strong>info@archistico.com</strong></a></li>
+          <li><a href="https://www.linkedin.com/in/emilie-rollandin-a8a5831a6/" target="_blank" rel="noopener"><span>LinkedIn</span><strong>Emilie Rollandin</strong></a></li>
+          <li><a href="https://github.com/archistico" target="_blank" rel="noopener"><span>GitHub</span><strong>@archistico</strong></a></li>
+          <li><a href="https://www.archistico.com/" target="_blank" rel="noopener"><span>Studio</span><strong>archistico.com</strong></a></li>
+          <li><a href="https://supercat.dev/" target="_blank" rel="noopener"><span>Blog</span><strong>supercat.dev</strong></a></li>
+        </ul>
+      </div>
+    </section>
 
-		<h3>Web</h3>
-		<p class="taglist2">
-		<span class="tag">PHP</span>-
-		<span class="tag">Javascript</span>-
-		<span class="tag">HTML5</span>-
-		<span class="tag">CSS3</span>-
-		<span class="tag">MySQL</span>
-		</p>
-		<div class="endtag"></div>
+  </main>
 
-		<h3>Grafica</h3>
-		<p class="taglist2">
-		<span class="tag">Photoshop</span> -
-		<span class="tag">Illustrator</span>
-		<span class="tag">InDesign</span>
-		</p>
-		<div class="endtag"></div>
-		
-		<h3>Software per l'architettura</h3>
-		<p class="taglist2">
-		<span class="tag">Autocad</span>-
-		<span class="tag">Revit</span>-
-		<span class="tag">Sketchup</span>-
-		<span class="tag">Blender</span>
-		</p>
-		
-		<p class="taglist2">
-		<span class="tag">Concrete Sismicad</span>-
-		<span class="tag">Primus</span>-
-		<span class="tag">Namirial Termo</span>
-		</p>
-		
-		<div class="endtag"></div>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Emilie Rollandin · Saint-Vincent (AO)</p>
+      <p class="footer-note">HTML, CSS e JavaScript · nessun framework, nessun cookie</p>
+    </div>
+  </footer>
 
-	</div>
-	</div>
-
-	<hr>
-
-	<div class="row">
-	<div class="one-third column">
-		<h2>Formazione <a id="education" href="#education">�</a></h2>
-	</div>
-	<div class="two-thirds column">
-		<h3><span class="date"><span>2004</span></span> Master Recherce</h3>
-		<p>
-		Titolo : Master Sciences de l'Information et des Syst&egrave;mes<br />
-		<i>(Aix en Provence : ENSAM)</i><br />
-		<i>(Marseille : Universit&eacute; Aix-Marseille)</i>
-		</p>
-		<p>
-		LSIS website : <a href="http://www.lsis.org/" target="_blank">www.lsis.org</a>
-		</p>
-		<h3><span class="date"><span>2002</span></span> <abbr title="Dipl&ocirc;me Propre de l'&Egrave;cole d'Architecture">DPEA</abbr></h3>
-		<p>
-		Titolo : M&eacute;tiers de la cr&eacute;ation et applications num&eacute;riques<br />
-		<i>(Ecole d'Architecture de Marseille Luminy)</i>
-		</p>
-		<h3><span class="date"><span>1996</span></span> Laurea</h3>
-		<p>
-		Titolo : Laurea in architettura<br />
-		<i>(Politecnico di Torino)</i>
-		</p>		
-
-		<hr>
-
-		<h3>Lingue</h3>
-		<p>
-		<span class="square"></span> Italiano
-		<br>
-		<span class="square"></span> Francese (ottimo)
-		<br>
-		<span class="square"></span> Inglese (base)
-		</p>
-
-		<h3>Hobby</h3>
-		<p>
-		<span class="square"></span> Pittura
-		<br>
-		<span class="square"></span> Musica
-		</p>
-
-	</div>
-	</div>
-
-	<hr>
-
-	<div class="summary">
-	<p>Emilie Rollandin
-	</p><div class="toc">
-		<a href="#experience">Esperienze</a>
-		<a href="#skills">Competenze</a>
-		<a href="#sparetime">Tempo libero</a>
-		<a href="#education">Formazione</a>
-
-		<hr>
-		<a class="email" href="mailto:info@archistico.com">info<span class="arobase">@</span>archistico.com</a>
-	</div>
-	</div>
-
-	<div class="container footer noprint">
-<div class="row">
-	<div class="one-third column">
-	&nbsp;
-	</div>
-	<div class="two-thirds column">
-	Ultimo aggiornamento: 22 dicembre 2015
-	</div>
-</div>
-</div>
-</div>
-
-
-</body></html>
+  <script src="script.js" defer></script>
+</body>
+</html>
